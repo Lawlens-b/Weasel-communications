@@ -1,1 +1,1 @@
-# BarQ-hotspot
+# weasel communication-hotpsot
